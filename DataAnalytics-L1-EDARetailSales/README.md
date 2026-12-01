@@ -125,42 +125,6 @@ Based on the exploratory analysis, the following recommendations can support bet
 4. **Sales Optimization:** Evaluate units sold and average transaction values to identify opportunities for improving revenue.
 5. **Improved Product Tracking:** Introduce Product ID and Product Name fields in future transaction records to enable detailed product-level analysis.
 
-## Project Files
-
-- `EDA_on_Retail_Sales_Data.ipynb` – Jupyter Notebook containing the complete EDA workflow.
-- `retail_sales_dataset.xlsx` – Original retail sales dataset.
-- `retail_sales_eda_summary.xlsx` – Exported analysis summary containing key analytical tables.
-
-## How to Run This Project
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/your-username/Retail-Sales-EDA-Analysis.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd Retail-Sales-EDA-Analysis
-   ```
-
-3. Install the required libraries:
-
-   ```bash
-   pip install pandas numpy matplotlib seaborn openpyxl jupyter
-   ```
-
-4. Launch Jupyter Notebook:
-
-   ```bash
-   jupyter notebook
-   ```
-
-5. Open `EDA_on_Retail_Sales_Data.ipynb` and run the cells sequentially.
-
-**Note:** Keep the Excel dataset in the same directory as the notebook.
-
 ## Conclusion
 
 This project provided practical experience in data cleaning, exploratory data analysis, statistical analysis, time-series analysis, customer segmentation, and data visualization.
