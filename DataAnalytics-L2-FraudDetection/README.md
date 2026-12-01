@@ -121,18 +121,6 @@ Discussed the potential architecture and technical considerations for processing
 - Performing feature importance analysis.
 - Exploring machine learning scalability considerations.
 
-## Repository Structure
-
-```text
-Credit-Card-Fraud-Detection/
-│
-├── Fraud_Detection.ipynb
-├── credit_card_fraud_detection_10k.xlsx
-├── fraud_detection_model_results.xlsx
-└── README.md
-```
-
-*Note: The model results Excel file is generated after successfully running the notebook.*
 
 ## Conclusion
 
@@ -140,7 +128,6 @@ This project demonstrates an end-to-end machine learning workflow for financial 
 
 It provides practical experience in data preprocessing, exploratory analysis, model development, performance evaluation, and feature importance analysis.
 
----
 
 **Project Category:** Machine Learning | Classification | Fraud Detection
 
