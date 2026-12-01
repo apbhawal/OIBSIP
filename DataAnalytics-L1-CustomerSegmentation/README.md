@@ -91,6 +91,19 @@ The project includes:
 - Frequency vs Monetary scatter plot
 - Customer count by cluster bar chart
 
+## Key Findings
+
+Through this project, I gained practical experience in:
+
+- Data preprocessing and exploratory data analysis.
+- RFM-style customer behaviour analysis.
+- Feature scaling and normalization.
+- Unsupervised machine learning.
+- K-Means clustering implementation.
+- Cluster evaluation using Elbow Method and Silhouette Score.
+- Customer segmentation and cluster profiling.
+- Translating analytical findings into business-oriented marketing recommendations.
+
 ## Business Insights & Marketing Recommendations
 
 The customer segments are evaluated using their average purchasing behaviour.
@@ -107,20 +120,6 @@ Potential marketing strategies include:
 
 These recommendations are intended to support customer retention, increase purchase activity, and improve customer engagement.
 
-
-## Key Learnings
-
-Through this project, I gained practical experience in:
-
-- Data preprocessing and exploratory data analysis.
-- RFM-style customer behaviour analysis.
-- Feature scaling and normalization.
-- Unsupervised machine learning.
-- K-Means clustering implementation.
-- Cluster evaluation using Elbow Method and Silhouette Score.
-- Customer segmentation and cluster profiling.
-- Translating analytical findings into business-oriented marketing recommendations.
-
 ## Conclusion
 
 This project demonstrates how unsupervised machine learning can be used to understand customer purchasing patterns and identify meaningful customer segments.
@@ -128,7 +127,5 @@ This project demonstrates how unsupervised machine learning can be used to under
 The analysis provides a foundation for data-driven marketing decisions, targeted customer engagement, and customer retention strategies.
 
 ---
-
-**Project Type:** Data Analytics / Machine Learning  
-**Algorithm:** K-Means Clustering  
+ 
 **Author:** Apurba Bhawal
