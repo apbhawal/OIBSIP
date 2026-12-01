@@ -107,16 +107,6 @@ Potential marketing strategies include:
 
 These recommendations are intended to support customer retention, increase purchase activity, and improve customer engagement.
 
-## Project Files
-
-```text
-Customer-Segmentation-Analysis/
-│
-├── Customer_Segmentation_Analysis.ipynb
-├── E-commerce Customer Behavior.xlsx
-├── Customer_Segmentation_Results.xlsx
-└── README.md
-```
 
 ## Key Learnings
 
