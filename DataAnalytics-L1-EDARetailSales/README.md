@@ -132,6 +132,5 @@ This project provided practical experience in data cleaning, exploratory data an
 It demonstrates how Python-based EDA can transform raw retail transaction data into meaningful insights and support data-driven business decisions.
 
 ---
-
-**Project Type:** Data Analytics | Exploratory Data Analysis  
-**Created With:** Python, Pandas, NumPy, Matplotlib, Seaborn
+  
+**Author:** Apurba Bhawal
