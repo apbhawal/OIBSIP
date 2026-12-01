@@ -109,7 +109,7 @@ Discussed the potential architecture and technical considerations for processing
 - Model performance monitoring.
 - Data and model drift detection.
 
-## Key Learning Outcomes
+## Key Findings
 
 - Understanding imbalanced classification problems.
 - Applying SMOTE and undersampling techniques.
@@ -128,7 +128,6 @@ This project demonstrates an end-to-end machine learning workflow for financial 
 
 It provides practical experience in data preprocessing, exploratory analysis, model development, performance evaluation, and feature importance analysis.
 
-
-**Project Category:** Machine Learning | Classification | Fraud Detection
-
-**Developed as a Data Analytics & Machine Learning Portfolio Project.**
+---
+   
+**Author:** Apurba Bhawal
